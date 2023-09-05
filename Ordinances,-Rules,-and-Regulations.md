@@ -1,0 +1,1 @@
+This section prescribes the Ordinances, Rules, and Regulations for statutory, organizational, and operational conduct of LYFPASS.
