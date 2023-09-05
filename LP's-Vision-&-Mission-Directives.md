@@ -17,3 +17,16 @@
      * That progress can be seen, read, or realized through visible opportunities, policies, processes, systems, and past institutional growth.
 5. **Principle of Knowledge:** 
      * That an ecosystem promoting implementation of knowledge is established, spread, and promoted.
+
+`For Students`
+(coming soon)
+
+`For Teachers`
+(coming soon)
+
+`For Parents`
+(coming soon)
+
+`For Government`
+(coming soon)
+
