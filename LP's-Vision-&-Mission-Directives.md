@@ -10,7 +10,7 @@
 1. **Principle of Transparency:**
      * That in an institution, relevant critical information is shared regularly and transparently to all by all stakeholders affected by that information.
 2. **Principle of Accountability:**
-     * That all institution are kept accountable through statutory, governing, and regulatory compliance through appropriate mechanisms.
+     * That institutions are kept accountable through statutory, governing, and regulatory compliance through appropriate mechanisms.
 3. **Principle of Governance:** 
      * That institutional governance is certifiably clean, open, efficient, and implements necessary penal measures internally and externally.
 4. **Principle of Progression: **
