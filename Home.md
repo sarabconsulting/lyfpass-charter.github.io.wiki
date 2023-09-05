@@ -1,6 +1,8 @@
 # Welcome to the lyfpass-charter wiki!
 
-> Update: For updates, assistance, and life changing service; consider registering at [LYFPASS](http://www.lyfpass.com)
+> Update: For regular updates, assistance, and life changing service; consider registering at [LYFPASS](http://www.lyfpass.com)
+
+
 
 
 
