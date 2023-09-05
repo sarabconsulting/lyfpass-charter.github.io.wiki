@@ -7,3 +7,5 @@ Please select a section from following:
 4. [The Education System (envisioned)](https://github.com/sarabconsulting/lyfpass-charter.github.io/wiki/The-Education-System-(envisioned))
 5. [Amendments (till 5th September 2023)](https://github.com/sarabconsulting/lyfpass-charter.github.io/wiki/Amendments-(till-5th-September-2023))
 6. [Upcoming Changes and Reforms](https://github.com/sarabconsulting/lyfpass-charter.github.io/wiki/Upcoming-Changes-and-Reforms)
+
+Copyright (C) LYFPASS ePlatforms LLP
