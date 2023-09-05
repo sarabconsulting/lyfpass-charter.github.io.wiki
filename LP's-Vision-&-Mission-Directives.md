@@ -1,11 +1,11 @@
 **Info: This document contains the list of LP Vision and Mission Statements! _Ref Glossary_**
 
 # Vision
-
+(coming soon)
 # Mission
-
+(coming soon)
 # Core Principles
-
+(coming soon)
 `For Institutions`
 1. **Principle of Transparency:**
      * That in an institution, relevant critical information is shared regularly and transparently to all by all stakeholders affected by that information.
