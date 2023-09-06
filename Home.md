@@ -1,3 +1,5 @@
+theme: Modernist
+
 Welcome to the lyfpass-charter.github.io wiki!
 
 Please select a section from following:
