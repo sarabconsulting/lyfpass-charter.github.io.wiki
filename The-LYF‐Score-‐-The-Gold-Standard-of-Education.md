@@ -23,18 +23,18 @@ The LYF-Score serves as a powerful tool for institutions, employers, and individ
 
 On the LYFPASS Platform a registered student can submit the educational information and request calculation of LYF-Score from the Dashboard. A LYF-Score panel is displayed on the platform which shows the following:
 
-## LYF-Score
+## LYF-Score on LYFPASS Platform
 
 This is the LYF-Score calculated based on the information submitted by the user.
 
-##Verified (LYF-Score)
+**Verified (Validated LYF-Score)**
 
 This score reflects the LYF-Score based on the verified and validated of LYF-Score by LYFPASS experts.
 
-##Change (LYF-Score)
+**Change (LYF-Score)**
 
 This metric shows the recent or last change of LYF-Score based on addition or removal of relevant information against a user's educational profile.
 
-##Tentative (LYF-Score)
+**Tentative (Future LYF-Score)**
 
 This metric shows what LYF-Score would become once the submitted information is validated and incorporated by the LYFPASS platform.
