@@ -29,7 +29,7 @@ This is the LYF-Score calculated based on the information submitted by the user.
 
 **Verified (Validated LYF-Score)**
 
-This score reflects the LYF-Score based on the verified and validated of LYF-Score by LYFPASS experts.
+This metric reflects the LYF-Score based on the verified and validated of LYF-Score by LYFPASS experts.
 
 **Change (LYF-Score)**
 
