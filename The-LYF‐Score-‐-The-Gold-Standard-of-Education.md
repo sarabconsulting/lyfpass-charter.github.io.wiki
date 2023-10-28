@@ -5,17 +5,17 @@ The calculation of the LYF-Score encompasses various parameters and subcategorie
 
 # LYF-Score Methodology
 
-The Educational History, accounts heavily for the LYF-Score, dives into the core academic journey of the individual. It evaluates factors such as the level of educational attainment, credit claim statistics in comparison to credits earned or accepted, and the number of courses taken, examinations attempted, and results obtained.
+The **Educational History**, accounts heavily for the LYF-Score, dives into the core academic journey of the individual. It evaluates factors such as the level of educational attainment, credit claim statistics in comparison to credits earned or accepted, and the number of courses taken, examinations attempted, and results obtained.
 
-The Educational Credentials, substantially contributes to the LYF-Score, delves into the quality and depth of an individual's academic achievements. This includes assessment of the overall achievement score, such as CGPA or final percentage, validation through micro-credentials and verified certifications, and recognition in various academic or extracurricular domains.
+The **Educational Credentials**, substantially contributes to the LYF-Score, delves into the quality and depth of an individual's academic achievements. This includes assessment of the overall achievement score, such as CGPA or final percentage, validation through micro-credentials and verified certifications, and recognition in various academic or extracurricular domains.
 
 The Educational Length or duration of the educational journey holds due importance in the LYF-Score calculation, where the number of years spent in study and the duration of association with an educational experience are assessed for their impact on the score.
 Any new educational applications are considered for an individual's current and previous enrolments, reflecting their commitment to continuous learning and adaptability to new educational pursuits.
 
-The interdisciplinary mix aspects are explored for the diversity and breadth of an individual's educational exploration, evaluating both their central disciplinary focus and their engagement with peripheral educational ventures for learning enhancement.
+The **interdisciplinary mix** aspects are explored for the diversity and breadth of an individual's educational exploration, evaluating both their central disciplinary focus and their engagement with peripheral educational ventures for learning enhancement.
 The Association metrics incorporate and reflect an individual's connections and collaborations within the educational sphere, including institutional LYF-Scores, certifications, and other relevant memberships.
 
-Lastly, educational outcomes consider the tangible results of an individual's education, such as income generated, employment history, and industry-specific LYF-Scores.
+Lastly, **educational outcomes** consider the tangible results of an individual's education, such as income generated, employment history, and industry-specific LYF-Scores.
 
 The LYF-Score serves as a powerful tool for institutions, employers, and individuals themselves to gauge the educational worthiness of an individual, providing a comprehensive overview that extends beyond traditional academic qualifications. It not only values educational achievements but also the overall educational journey and outcomes, fostering a more holistic approach to evaluating an individual's educational profile.
 
