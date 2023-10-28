@@ -9,7 +9,7 @@ The **Educational History**, accounts heavily for the LYF-Score, dives into the 
 
 The **Educational Credentials**, substantially contributes to the LYF-Score, delves into the quality and depth of an individual's academic achievements. This includes assessment of the overall achievement score, such as CGPA or final percentage, validation through micro-credentials and verified certifications, and recognition in various academic or extracurricular domains.
 
-The Educational Length or duration of the educational journey holds due importance in the LYF-Score calculation, where the number of years spent in study and the duration of association with an educational experience are assessed for their impact on the score.
+The **Educational Length** or duration of the educational journey holds due importance in the LYF-Score calculation, where the number of years spent in study and the duration of association with an educational experience are assessed for their impact on the score.
 Any new educational applications are considered for an individual's current and previous enrolments, reflecting their commitment to continuous learning and adaptability to new educational pursuits.
 
 The **interdisciplinary mix** aspects are explored for the diversity and breadth of an individual's educational exploration, evaluating both their central disciplinary focus and their engagement with peripheral educational ventures for learning enhancement.
