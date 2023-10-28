@@ -13,7 +13,7 @@
      * That institutions are kept accountable through statutory, governing, and regulatory compliance through appropriate mechanisms.
 3. **Principle of Governance:** 
      * That institutional governance is certifiably clean, open, efficient, and implements necessary penal measures internally and externally.
-4. **Principle of Progression: **
+4. **Principle of Progression:**
      * That progress can be seen, read, or realized through visible opportunities, policies, processes, systems, and past institutional growth.
 5. **Principle of Knowledge:** 
      * That an ecosystem promoting implementation of knowledge is established, spread, and promoted.
